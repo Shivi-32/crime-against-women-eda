@@ -1,8 +1,6 @@
 # Crimes Against Women in India (2001–2021)
 
-I made this project to explore the reported cases of crimes against women across states and union territories in India from 2001 to 2021. I wanted to get a better picture of how the reported numbers changed over time, how the seven crime categories compare, and how the patterns differ between regions.
-
-This is an exploratory data analysis project. I used Python to clean the dataset, compare reported case counts and create visualisations. I have not built a prediction model, and the analysis does not try to explain why the numbers changed.
+This project examines reported cases of crimes against women across states and union territories in India from 2001 to 2021. Using Python, I cleaned and explored the dataset, compared the seven crime categories, looked at changes over time, and examined how reported crime patterns differ across regions. The work is descriptive: it does not build a prediction model or establish why the reported numbers changed.
 
 ## Project structure
 
